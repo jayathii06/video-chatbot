@@ -1,4 +1,6 @@
 # VideoMind - AI Chatbot Q&A
+notes - [videomind.pdf](https://github.com/user-attachments/files/36609013/videomind.pdf)
+
 
 Ask questions about any YouTube video in natural language. VideoMind extracts the transcript, builds a semantic search index, and uses an LLM to answer questions grounded in the video content.
 
